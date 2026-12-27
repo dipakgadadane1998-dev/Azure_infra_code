@@ -1,0 +1,11 @@
+@"
+
+Azure_infra_code/
+Terraform/Azure_infra_code_upload/
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+*.tfplan
+"@ | Add-Content .gitignore
